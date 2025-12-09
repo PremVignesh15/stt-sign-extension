@@ -1,0 +1,8 @@
+#stt-sign-overlay {
+  position: fixed; bottom: 20px; right: 20px; z-index: 10000;
+  background: rgba(0,0,0,0.8); color: white; padding: 15px;
+  border-radius: 10px; max-width: 300px; font-size: 18px;
+}
+.caption-box { margin-bottom: 10px; }
+.sign-video-container video { max-height: 100px; margin: 2px; }
+.popup-container { width: 200px; padding: 15px; }
